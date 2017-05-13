@@ -2,11 +2,11 @@ Welcome to the TC_Hackathon_2017 wiki!
 
 # Models:
 
-Hardware (@david)
+[Hardware](https://github.com/MnAnX/TC_Hackathon_2017/wiki/Hardware) (@david)
 
-Backend (@nanx)
+[Backend Server](https://github.com/MnAnX/TC_Hackathon_2017/wiki/Backend-Server) (@nanx)
 
-Admin Webapp (@samlee)
+[Admin WebApp](https://github.com/MnAnX/TC_Hackathon_2017/wiki/Admin-Webapp) (@samlee)
 
-Mobile App (@ofra)
+[Mobile App](https://github.com/MnAnX/TC_Hackathon_2017/wiki/Mobile-App) (@ofra)
 
