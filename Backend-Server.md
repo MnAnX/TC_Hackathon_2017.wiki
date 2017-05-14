@@ -1,7 +1,7 @@
 @nanx
 
 server URL:
-http://<i_dont_know_my_domain_yet>:8080/
+http://38.96.160.130:8080/
 
 APIs:
 
