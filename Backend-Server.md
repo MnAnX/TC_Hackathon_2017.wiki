@@ -12,7 +12,7 @@ req: {"email":"<login_email>"}
 resp: {}
 
 
-/GetBoxevents
+/GetBoxEvents
 
 req: {"boxId":"<box_id>", "slotId":"<default_1>"}
 
