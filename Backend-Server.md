@@ -9,3 +9,10 @@ APIs:
 
 req: {"email":"<login_email>"}
 
+resp: {}
+
+
+/GetBoxevents
+
+req: {"boxId":"<box_id>", "slotId":"<default_1>"}
+
